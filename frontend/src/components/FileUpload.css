@@ -1,0 +1,74 @@
+.file-upload {
+  width: 100%;
+}
+
+.drop-zone {
+  border: 3px dashed #667eea;
+  border-radius: 12px;
+  padding: 3rem 2rem;
+  text-align: center;
+  background: #f9f7ff;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.drop-zone:hover {
+  border-color: #764ba2;
+  background: #f0ecff;
+}
+
+.drop-zone.dragging {
+  border-color: #764ba2;
+  background: #e8e0ff;
+  transform: scale(1.02);
+}
+
+.upload-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.drop-zone h2 {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+}
+
+.drop-zone p {
+  margin: 0.5rem 0;
+  color: #666;
+}
+
+.file-input-label {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.2s;
+  margin: 0.5rem 0;
+}
+
+.file-input-label:hover {
+  transform: translateY(-2px);
+}
+
+.hidden-input {
+  display: none;
+}
+
+.file-size-info {
+  font-size: 0.85rem;
+  opacity: 0.7;
+  margin-top: 1rem;
+}
+
+.error {
+  color: #d32f2f;
+  background: #ffebee;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-top: 1rem;
+  border-left: 4px solid #d32f2f;
+}

@@ -1,0 +1,181 @@
+.validation-dashboard {
+  width: 100%;
+}
+
+.validation-dashboard h2 {
+  margin-bottom: 2rem;
+}
+
+.no-data {
+  text-align: center;
+  padding: 2rem;
+  color: #999;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.metric-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.metric-card h3 {
+  margin: 0 0 1rem 0;
+  color: #666;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-indicator {
+  padding: 1.5rem;
+  border-radius: 6px;
+  color: white;
+  font-weight: 700;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 0.75rem;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4caf50 0%, #45a049 100%);
+  transition: width 0.3s;
+}
+
+.metric-value {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.status-description,
+.metric-description {
+  font-size: 0.8em;
+  color: #666;
+  margin-top: 4px;
+  font-style: italic;
+}
+
+.model-info {
+  margin-top: 16px;
+  padding: 16px;
+  background: #f8f8f8;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.model-info h3 {
+  margin: 0 0 12px 0;
+  color: #2d2d2d;
+  font-size: 1.1em;
+}
+
+.model-info p {
+  margin: 8px 0;
+  font-size: 0.9em;
+}
+
+.model-info strong {
+  color: #2d2d2d;
+}
+
+.failed-section {
+  background: #fff3e0;
+  border: 1px solid #ffe0b2;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.failed-section h3 {
+  margin: 0 0 1.5rem 0;
+  color: #e65100;
+}
+
+.checks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.check-detail {
+  background: white;
+  padding: 1rem;
+  border-radius: 6px;
+  border-left: 3px solid #ff9800;
+}
+
+.check-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.check-name {
+  font-weight: 600;
+  color: #333;
+}
+
+.check-status {
+  color: #e65100;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.check-values {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.check-values p {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.check-details {
+  background: #f5f5f5;
+  padding: 0.75rem;
+  border-radius: 4px;
+  margin-top: 0.75rem;
+}
+
+.check-details p {
+  margin: 0.25rem 0;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.passed-summary {
+  background: #e8f5e9;
+  border: 1px solid #c8e6c9;
+  padding: 1rem;
+  border-radius: 6px;
+  color: #2e7d32;
+}
+
+.passed-summary p {
+  margin: 0;
+  font-weight: 600;
+}
